@@ -1,0 +1,15 @@
+{
+  "name": "omap_usb_boot",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "omap_usb_boot_bg.wasm",
+    "omap_usb_boot.js",
+    "omap_usb_boot.d.ts"
+  ],
+  "main": "omap_usb_boot.js",
+  "types": "omap_usb_boot.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}

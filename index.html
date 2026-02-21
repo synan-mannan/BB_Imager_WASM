@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OMAP USB Boot Flasher</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="downloader">
+      <div class="downloader-content">
+        <h2>Download Images</h2>
+        <p class="downloader-subtitle">
+          Get official BeagleBoard images from the web
+        </p>
+
+        <div class="image-source-group">
+          <label for="imageSource">Select Image Source</label>
+          <select id="imageSource" class="source-select">
+            <option value="official">Official BeagleBoard Repository</option>
+            <option value="community">Community Images</option>
+            <option value="custom">Custom URL</option>
+          </select>
+        </div>
+
+        <div class="image-list-wrapper">
+          <div class="available-images" id="availableImages">
+            <p class="loading-text">Loading available images...</p>
+          </div>
+        </div>
+
+        <div class="downloader-actions">
+          <a
+            href="https://beagleboard.org/getting-started"
+            target="_blank"
+            class="btn-secondary"
+            >Visit Official Website</a
+          >
+          <button id="downloadBtn" class="btn-primary">
+            Download Selected
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <h1>OMAP USB Boot Flasher</h1>
+      <p class="subtitle">Flash images to OMAP devices via USB</p>
+
+      <div class="form-group">
+        <label for="imageFile">Select Image File</label>
+        <div class="file-input-wrapper">
+          <input type="file" id="imageFile" accept=".bin,.img,.hex,.xz" />
+          <label for="imageFile" class="file-input-label">
+            <span id="fileName">Click to select image file</span>
+          </label>
+          <div id="fileInfo" class="file-info"></div>
+        </div>
+      </div>
+
+      <button id="flashBtn">Connect & Flash</button>
+
+      <div id="log"></div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
