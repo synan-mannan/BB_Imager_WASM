@@ -21,29 +21,17 @@ const beagleBoardImages = {
     {
       name: "BeagleBoard AI - Debian 12",
       size: "3.2 GB",
-      url: "https://beagleboard.org/dist/beagleboard-ai/debian-12/latest.img.xz",
+      url: "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-eMMC-flasher-debian-11.7-iot-armhf-2023-09-02-4gb.img.xz",
     },
     {
       name: "BeagleBone Black - Debian 11",
       size: "2.8 GB",
-      url: "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-eMMC-flasher-debian-11.7-iot-armhf-2023-09-02-4gb.img.xz",
+      url: "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-13.3-base-v6.19-armhf-2026-02-12-4gb.img.xz",
     },
     {
       name: "BeagleBone Green - Ubuntu 22.04",
       size: "2.5 GB",
       url: "https://files.beagle.cc/file/beagleboard-public-2021/images/am335x-debian-13.3-base-v6.18-armhf-2026-01-22-4gb.img.xz",
-    },
-  ],
-  community: [
-    {
-      name: "Custom Community Build v1.0",
-      size: "1.5 GB",
-      url: "https://community.beagleboard.org/images/custom-v1.0.img.xz",
-    },
-    {
-      name: "iot-gateway Edition",
-      size: "1.8 GB",
-      url: "https://community.beagleboard.org/images/iot-gateway.img.xz",
     },
   ],
 };
